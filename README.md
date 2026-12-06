@@ -1,120 +1,110 @@
-# معرض لمياء الشمري | LAMIA ALSHAMMARI
+# ARTÉRA — Digital Art Gallery
+### Designed by Lamia Alshammari
 
-معرض فني رقمي تفاعلي يقدّم تجربة استكشاف للأعمال الفنية داخل مساحة عرض افتراضية. يجمع المشروع بين التصميم التحريري الهادئ، الصور الفنية، والانتقال إلى صفحة مستقلة لكل عمل لعرض قصته وتفاصيله.
+An interactive digital art gallery designed to create an immersive way to explore a curated collection of artworks. ARTÉRA combines a calm editorial aesthetic, visual storytelling, and dedicated pages for discovering each piece.
 
-## نظرة عامة
+## Overview
 
-- صفحة رئيسية بتجربة معرض فني تفاعلية.
-- مجموعة من ستة أعمال فنية، لكل عمل عنوان وقصة وتفاصيل.
-- صفحة مستقلة لكل لوحة مع إمكانية الانتقال بين الأعمال.
-- تصميم متجاوب مع الشاشات الكبيرة والأجهزة اللوحية والهواتف.
-- بيانات الأعمال ومحتواها مجمّعة في ملف واحد لتسهيل التعديل.
+- An interactive gallery-style homepage.
+- A curated collection of six artworks, each with its own title, story, and details.
+- Dedicated artwork pages with navigation between pieces.
+- Responsive layouts for desktop, tablet, and mobile screens.
+- Artwork content organized in one place for easier updates.
 
-## التقنيات المستخدمة
+## Tech Stack
 
 - React
 - TypeScript
-- TanStack Start وTanStack Router
+- TanStack Start
+- TanStack Router
 - Vite
 - Tailwind CSS
-- Bun أو npm لإدارة الحزم
+- Bun / npm
 
-## محتويات المشروع
+## Project Structure
 
 ```text
-public/                     ملفات الموقع العامة والأيقونة
+public/                     Public assets and site icon
 src/
-├── assets/                 صور الأعمال الفنية
-├── components/ui/          مكونات واجهة الاستخدام
-├── lib/works.ts            بيانات الأعمال وقصصها
+├── assets/                 Artwork images
+├── components/ui/          UI components
+├── lib/works.ts            Artwork data and stories
 ├── routes/
-│   ├── index.tsx           الصفحة الرئيسية
-│   └── works.$slug.tsx     صفحة تفاصيل كل عمل
-├── styles.css              التنسيقات والهوية البصرية
-└── test/                   اختبارات المشروع
-package.json                الحزم وأوامر التشغيل
-vite.config.ts              إعدادات Vite
+│   ├── index.tsx           Gallery homepage
+│   └── works.$slug.tsx     Artwork detail page
+├── styles.css              Global styles and visual identity
+└── test/                   Project tests
+package.json                Dependencies and scripts
+vite.config.ts              Vite configuration
 ```
 
-## متطلبات التشغيل
+## Requirements
 
-- Node.js 22 أو أحدث.
-- Bun (موصى به) أو npm.
+- Node.js 22 or later
+- Bun (recommended) or npm
 
-## تشغيل المشروع محليًا
+## Getting Started
 
-1. فك ضغط المشروع وافتح مجلده في الطرفية.
-2. ثبّت الحزم:
+1. Extract the project and open its folder in your terminal.
+2. Install the dependencies:
 
 ```bash
 bun install
 ```
 
-أو باستخدام npm:
+Alternatively:
 
 ```bash
 npm install
 ```
 
-3. شغّل بيئة التطوير:
+3. Start the development server:
 
 ```bash
 bun run dev
 ```
 
-أو:
+Or:
 
 ```bash
 npm run dev
 ```
 
-4. افتح عنوان localhost الذي يظهر في الطرفية.
+4. Open the local URL displayed in your terminal.
 
-## البناء والنشر
-
-لإنشاء نسخة الإنتاج:
+## Production Build
 
 ```bash
 bun run build
-```
-
-ولمعاينتها محليًا:
-
-```bash
 bun run preview
 ```
 
-يمكن استخدام أوامر npm المقابلة:
+With npm:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## الاختبارات وفحص جودة الكود
+## Testing and Code Quality
 
 ```bash
 bun run test
 bun run lint
 ```
 
-## تعديل الأعمال الفنية
+## Customizing the Artwork Collection
 
-يمكن تعديل أسماء الأعمال ووصفها وقصصها وبياناتها من:
+Artwork titles, descriptions, stories, and related data can be updated in `src/lib/works.ts`.
 
-`src/lib/works.ts`
+Artwork images are located in `src/assets/`. If you replace an image or change its filename, update the corresponding image reference in the artwork data file.
 
-أما الصور فتوجد داخل:
+## Content Note
 
-`src/assets/`
-
-عند إضافة صورة أو استبدالها، تأكد من تحديث مسارها في ملف بيانات الأعمال إذا تغيّر اسم الملف.
-
-## ملاحظة حول المحتوى
-
-الأعمال والقصص النصية المرفقة في النسخة الحالية هي محتوى تجريبي مُعدّ للعرض، ويمكن استبدالها بالأعمال والنصوص النهائية عند الحاجة.
+The artwork descriptions and stories included in this version are sample content intended for presentation. They can be replaced with final artwork and editorial text at any time.
 
 ---
 
-**تم تصميمه بواسطة لمياء الشمري**  
+**ARTÉRA**  
+**Designed by Lamia Alshammari**  
 **LAMIA ALSHAMMARI**
